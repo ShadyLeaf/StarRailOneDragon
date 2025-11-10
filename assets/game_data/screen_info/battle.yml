@@ -34,9 +34,9 @@ area_list:
   id_mark: false
   pc_rect:
   - 544
-  - 923
+  - 950
   - 880
-  - 975
+  - 1002
   text: 退出关卡
   lcs_percent: 0.7
   template_sub_dir: ''
@@ -48,9 +48,9 @@ area_list:
   id_mark: false
   pc_rect:
   - 1180
-  - 930
+  - 957
   - 1330
-  - 960
+  - 987
   text: 再来一次
   lcs_percent: 0.7
   template_sub_dir: ''
