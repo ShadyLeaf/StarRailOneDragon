@@ -85,13 +85,14 @@ class UseTrailblazePower(SrOperation):
         获取当前的挑战次数
         :return:
         """
+        current_challenge_times = self.plan_times - self.finish_times
         if self.mission.cate.cn in ['拟造花萼（金）', '拟造花萼（赤）']:
-            current_challenge_times = self.plan_times - self.finish_times
+            if current_challenge_times > 24:
+                current_challenge_times = 24
+        else:
             if current_challenge_times > 6:
                 current_challenge_times = 6
-            return current_challenge_times
-        else:
-            return 1
+        return current_challenge_times
 
     @node_from(from_name='选择次数')
     @operation_node(name='点击挑战')
